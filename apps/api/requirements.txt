@@ -1,0 +1,10 @@
+aiohttp
+pydantic
+aiosqlite
+redis
+pyyaml
+prometheus-client
+python-json-logger
+pytest
+pytest-asyncio
+ulid-py

@@ -1,0 +1,9 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: 'pastebin-api'
+    static_configs:
+      - targets: ['paste-api:8085']
+    metrics_path: '/metrics'
+    scrape_interval: 5s
